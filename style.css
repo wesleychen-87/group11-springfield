@@ -1,8 +1,3 @@
-/* =========================================================
-   春田市荒謬大亂鬥｜第11組
-   風格：綜藝字卡迷因風（高彩度、粗黑框、貼紙感）
-   ========================================================= */
-
 :root {
   --ink: #161412;
   --paper: #fff7e8;
@@ -33,7 +28,6 @@ body {
   color: var(--ink);
   line-height: 1.75;
   background-color: var(--paper);
-  /* 網點底紋 */
   background-image: radial-gradient(rgba(22, 20, 18, .09) 1.6px, transparent 1.7px);
   background-size: 22px 22px;
   overflow-x: hidden;
@@ -43,7 +37,6 @@ a { color: inherit; }
 img { display: block; max-width: 100%; }
 ul { margin: 0; padding: 0; list-style: none; }
 
-/* ---------- 共用：貼紙、按鈕 ---------- */
 .chip {
   display: inline-block;
   padding: 2px 14px;
@@ -86,7 +79,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   transform: rotate(-2deg);
 }
 
-/* 爆炸星形貼紙 */
 .burst {
   position: relative;
   display: grid;
@@ -105,7 +97,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   transform: rotate(-8deg);
 }
 
-/* ---------- 頂部快訊跑馬燈 ---------- */
 .ticker {
   position: relative;
   z-index: 30;
@@ -142,7 +133,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .ticker__move i { color: var(--sun); font-style: normal; }
 @keyframes ticker { to { transform: translateX(-100%); } }
 
-/* ---------- 導覽列 ---------- */
 .nav {
   position: sticky;
   top: 0;
@@ -183,7 +173,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .nav__links a:hover { background: var(--sun); border-color: var(--ink); }
 
-/* ---------- 首屏 ---------- */
 .hero {
   display: grid;
   grid-template-columns: 1.25fr 1fr;
@@ -257,7 +246,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   object-fit: cover;
   border: 3px solid var(--ink);
 }
-/* 沒有海報時的替代畫面 */
 .poster.is-empty::after {
   content: attr(data-fallback);
   position: absolute;
@@ -294,7 +282,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   50%      { transform: rotate(6deg) scale(1.06); }
 }
 
-/* ---------- 區塊 ---------- */
 .section {
   max-width: 1200px;
   margin: 0 auto;
@@ -303,7 +290,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .section__head { margin-bottom: 36px; }
 .section__note { margin: 16px 0 0; font-weight: 700; font-size: 1.05rem; }
 
-/* 綜藝字卡標題 */
 .caption {
   display: inline-block;
   margin: 0;
@@ -323,7 +309,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .caption--pink   { background: var(--hot); }
 .caption--sky    { background: var(--sky); }
 
-/* ---------- 影片 ---------- */
 .player {
   position: relative;
   padding: 16px;
@@ -409,7 +394,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .player__out { margin: 22px 0 0; font-weight: 700; }
 .player__out a { font-weight: 900; color: var(--hot); }
 
-/* ---------- 劇情 ---------- */
 .acts {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -460,7 +444,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .act--yellow { background: linear-gradient(#fff 70%, #fff4cf); }
 .act--pink   { background: linear-gradient(#fff 70%, #ffe3ea); }
 
-/* 鎖住的第四幕 */
 .act--locked {
   background: repeating-linear-gradient(-45deg, var(--sun) 0 26px, var(--ink) 26px 52px);
   color: #fff;
@@ -499,7 +482,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   opacity: .9;
 }
 
-/* ---------- 團隊 ---------- */
 .team {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -528,7 +510,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   border-radius: 12px;
 }
 .member__photo img { width: 100%; height: 100%; object-fit: cover; }
-/* 沒有照片時：顯示姓氏大字 */
 .member__photo.is-empty::after {
   content: attr(data-initial);
   position: absolute;
@@ -565,7 +546,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   background: var(--paper);
 }
 
-/* ---------- 片尾 ---------- */
 .footer {
   margin-top: 40px;
   padding: clamp(56px, 8vw, 96px) clamp(16px, 4vw, 48px) 32px;
@@ -606,11 +586,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .footer__copy { margin: 40px 0 0; font-size: .92rem; opacity: .75; }
 
-/* ---------- 進場動畫 ---------- */
 .reveal { opacity: 0; translate: 0 36px; transition: opacity .5s ease, translate .5s cubic-bezier(.2, 1.4, .4, 1); }
 .reveal.is-in { opacity: 1; translate: 0 0; }
 
-/* ---------- 響應式 ---------- */
 @media (max-width: 960px) {
   .team { grid-template-columns: repeat(2, 1fr); }
 }
